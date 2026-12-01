@@ -114,15 +114,15 @@
       "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.148/ios-1.4.21.zip"
     },
     "1.5.0": {
-      "otaVersion": 464768575,
-      "releaseId": 464768575,
-      "releaseTag": "0.0.150",
+      "otaVersion": 465573284,
+      "releaseId": 465573284,
+      "releaseTag": "0.0.152",
       "releaseName": "OTA Update ios-1.5.0.zip",
-      "publishedAt": "2026-12-01T12:52:11Z",
-      "assetId": 817421293,
+      "publishedAt": "2026-12-01T23:02:20Z",
+      "assetId": 819627456,
       "assetName": "ios-1.5.0.zip",
-      "assetSize": 9348826,
-      "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.150/ios-1.5.0.zip"
+      "assetSize": 9348519,
+      "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.152/ios-1.5.0.zip"
     }
   }
 }
