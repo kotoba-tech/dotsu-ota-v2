@@ -101,6 +101,17 @@
       "assetName": "android-1.4.21.zip",
       "assetSize": 8010238,
       "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.149/android-1.4.21.zip"
+    },
+    "1.5.0": {
+      "otaVersion": 464773405,
+      "releaseId": 464773405,
+      "releaseTag": "0.0.151",
+      "releaseName": "OTA Update android-1.5.0.zip",
+      "publishedAt": "2026-12-01T12:56:17Z",
+      "assetId": 817436794,
+      "assetName": "android-1.5.0.zip",
+      "assetSize": 9318917,
+      "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.151/android-1.5.0.zip"
     }
   }
 }
