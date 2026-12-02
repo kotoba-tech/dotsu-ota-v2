@@ -13,6 +13,17 @@
       "assetName": "enterprise-ios-1.4.14.zip",
       "assetSize": 7846863,
       "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.142/enterprise-ios-1.4.14.zip"
+    },
+    "1.5.0": {
+      "otaVersion": 465686607,
+      "releaseId": 465686607,
+      "releaseTag": "0.0.154",
+      "releaseName": "OTA Update enterprise-ios-1.5.0.zip",
+      "publishedAt": "2026-12-02T01:26:20Z",
+      "assetId": 820070863,
+      "assetName": "enterprise-ios-1.5.0.zip",
+      "assetSize": 9347066,
+      "downloadUrl": "https://github.com/kotoba-tech/dotsu-ota-v2/releases/download/0.0.154/enterprise-ios-1.5.0.zip"
     }
   }
 }
